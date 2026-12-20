@@ -1,0 +1,15 @@
+.service-jump-nav {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+}
+
+.service-label {
+  font-weight: bold;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  color: #b92222;
+}
+
