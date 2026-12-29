@@ -1,0 +1,13 @@
+.eyebrow.page-title-eyebrow {
+  margin-bottom: 20px;
+}
+
+.page-title-heading {
+  margin-bottom: 22px;
+}
+
+@media (max-width: 680px) {
+  .eyebrow.page-title-eyebrow {
+    margin-bottom: 16px;
+  }
+}

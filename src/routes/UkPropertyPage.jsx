@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
+import PageTitle from '../components/PageTitle'
 
 export default function UkPropertyPage({ content }) {
   return (
     <>
       <section className="page-intro page-intro-grid section-wrap">
         <div>
-          <p className="eyebrow"><span className="eyebrow-dot" />{content.ukProperty.eyebrow}</p>
-          <h1>{content.ukProperty.title}</h1>
+          <PageTitle eyebrow={content.ukProperty.eyebrow} title={content.ukProperty.title} />
           <p className="page-lead">{content.ukProperty.intro}</p>
         </div>
         <div className="property-visual">

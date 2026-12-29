@@ -2,6 +2,8 @@
   "brand": "MyCertificates",
   "skipLink": "Skip to content",
   "navigationLabel": "Main navigation",
+  "openMenu": "Open navigation menu",
+  "closeMenu": "Close navigation menu",
   "switchLanguage": "Switch to Bulgarian",
   "languageSwitch": "Български",
   "darkTheme": "Dark",
@@ -23,7 +25,6 @@
   },
   "home": {
     "servicesTitle": "Explore the services",
-    "servicesIntro": "Start with the area you need help with. Each service page explains the details.",
     "aboutAction": "More about MyCertificates",
     "processTitle": "How it works",
     "faqTitle": "Questions before you begin"
@@ -35,9 +36,7 @@
     "primaryAction": "Let’s talk",
     "secondaryAction": "Explore services",
     "note": "A personal service in Bulgarian and English.",
-    "imageAlt": "Illustration of an accountant working at a desk",
-    "imageNote": "A clearer view of your numbers",
-    "imageCaption": "Clarity, one step at a time"
+    "imageAlt": "Illustration of an accountant working at a desk"
   },
   "trustLabel": "A thoughtful service",
   "trustItems": [
@@ -48,49 +47,51 @@
   "services": {
     "eyebrow": "How I can help",
     "title": "The numbers, taken care of.",
-    "intro": "Choose the support that fits your business today. We can start with one service and adapt as your needs change.",
-    "more": "What this can include",
+    "intro": "Accounting support for sole traders and limited companies.",
     "pageEyebrow": "Services",
-    "pageTitle": "Accounting support, shaped around you.",
-    "pageIntro": "Browse the areas below and open the one that best matches the questions you have. These descriptions are mockup copy and should be checked against the services actually offered.",
-    "jumpLabel": "Jump to a service",
-    "openService": "Read about this service",
-    "detailsHeading": "How this service can help",
-    "includedLabel": "Possible areas of support",
+    "pageTitle": "Services for your business",
+    "pageIntro": "A clear list of accounting support, from tax and VAT to payroll and consultations.",
+    "openService": "View service",
     "serviceAction": "Ask about this service",
-    "note": "The final scope depends on your business, location, and circumstances. We’ll confirm what is included before any work begins.",
     "items": [
       {
-        "slug": "bookkeeping",
-        "title": "Bookkeeping",
-        "summary": "Keep your records organised and your financial picture up to date.",
-        "details": "Support with day-to-day bookkeeping, recording income and expenses, and keeping documents in order. The exact scope can be agreed around your business.",
-        "points": ["Organising invoices, receipts, and records", "Recording business income and expenses", "Preparing information for regular reviews"]
+        "slug": "sole-traders",
+        "title": "Accounting for sole traders (self-employed)",
+        "summary": "Keep business records organised and get support with your self-assessment tax return."
       },
       {
-        "slug": "accounts-reporting",
-        "title": "Accounts & reporting",
-        "summary": "Understand what your figures are telling you, without the jargon.",
-        "details": "Help preparing accounts and useful financial summaries, with a clear explanation of what they mean and what information is still needed.",
-        "points": ["Preparing agreed accounts and summaries", "Making key figures easier to understand", "Identifying information still needed"]
+        "slug": "mtd-income-tax",
+        "title": "Making Tax Digital (MTD) for Income Tax",
+        "summary": "Get help with digital record-keeping and income tax submissions if MTD applies to you."
       },
       {
-        "slug": "tax-vat",
-        "title": "Tax & VAT support",
-        "summary": "Stay on top of relevant tax and VAT responsibilities.",
-        "details": "Guidance and preparation support for applicable tax and VAT requirements. The right service depends on your location, business structure, and circumstances.",
-        "points": ["Discussing which requirements may apply", "Organising information for agreed filings", "Planning around relevant deadlines"]
+        "slug": "limited-companies",
+        "title": "Accounting for limited companies (Ltd.)",
+        "summary": "Support with company accounts and the regular accounting responsibilities of running a Ltd."
       },
       {
-        "slug": "payroll-business-support",
-        "title": "Payroll & business support",
-        "summary": "Get help with the recurring admin behind running a business.",
-        "details": "Discuss payroll and other ongoing accounting tasks, plus practical support to help you keep business records and deadlines organised.",
-        "points": ["Discussing payroll needs and responsibilities", "Keeping recurring records organised", "Agreeing a practical routine for regular tasks"]
+        "slug": "payroll-paye",
+        "title": "Payroll (Pay As You Earn - PAYE)",
+        "summary": "Run payroll and manage the regular reporting for your employees."
+      },
+      {
+        "slug": "vat-returns",
+        "title": "VAT returns",
+        "summary": "Keep VAT records organised and prepare returns using your business records."
+      },
+      {
+        "slug": "cis",
+        "title": "Construction Industry Scheme (CIS)",
+        "summary": "Support with contractor and subcontractor records, deductions and CIS returns."
+      },
+      {
+        "slug": "consultations",
+        "title": "Consultations",
+        "summary": "Discuss your accounts, tax questions and next steps in a one-to-one conversation."
       }
     ],
-    "bottomTitle": "Not sure where to start?",
-    "bottomText": "Tell us what you’re trying to manage and we can work out which service is relevant."
+    "bottomText": "Not sure which service you need? Get in touch and tell us what you’re looking for.",
+    "bottomAction": "Get in touch"
   },
   "ukProperty": {
     "pageTitle": "UK property accounting support",
@@ -121,8 +122,12 @@
   "about": {
     "pageTitle": "About MyCertificates",
     "pageEyebrow": "About us",
-    "pageHeading": "A personal accounting service, with clear communication.",
-    "pageIntro": "MyCertificates supports clients in Bulgarian and English. Replace this introduction with the accountant’s own story, qualifications, and verified experience.",
+    "contactHeading": "Get in touch",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Email address will be added",
+    "whatsappLabel": "WhatsApp",
+    "whatsappPlaceholder": "Phone number will be added",
+    "contactImageAlt": "Temporary contact section image",
     "storyHeading": "Built around clear conversations",
     "eyebrow": "A little about the service",
     "title": "Good accounting starts with a good conversation.",
@@ -183,12 +188,12 @@
     "eyebrow": "Ready when you are",
     "title": "Let’s make the next step clearer.",
     "description": "Have a question or want to talk through your accounting needs? Get in touch and tell me a little about your business.",
-    "action": "Email the accountant",
-    "email": "",
+    "action": "Contact",
+    "email": "info@mycertificates.co.uk",
+    "whatsapp": "",
     "missing": "Add a verified email address or contact link before publishing."
   },
   "footer": {
-    "tagline": "Accounting support in Bulgarian and English.",
-    "backToTop": "Back to top"
+    "tagline": "Accounting support in Bulgarian and English."
   }
 }

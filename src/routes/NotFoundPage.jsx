@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
+import PageTitle from '../components/PageTitle'
 
 export default function NotFoundPage({ content }) {
   return (
     <section className="page-intro not-found-page section-wrap">
-      <p className="eyebrow">{content.pageTitles.notFound}</p>
-      <h1>{content.pageTitles.notFound}</h1>
+      <PageTitle eyebrow={content.pageTitles.notFound} title={content.pageTitles.notFound} />
       <Link className="button button-primary" to="/">{content.nav.home}</Link>
     </section>
   )

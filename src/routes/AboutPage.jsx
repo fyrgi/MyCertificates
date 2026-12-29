@@ -1,12 +1,30 @@
 import { Link } from 'react-router-dom'
+import PageTitle from '../components/PageTitle'
 
 export default function AboutPage({ content }) {
   return (
     <>
-      <section className="page-intro section-wrap">
-        <p className="eyebrow"><span className="eyebrow-dot" />{content.about.pageEyebrow}</p>
-        <h1>{content.about.pageHeading}</h1>
-        <p className="page-lead">{content.about.pageIntro}</p>
+      <section className="about-contact-hero section-wrap">
+        <div className="about-contact-copy">
+          <PageTitle eyebrow={content.about.pageEyebrow} title={content.about.contactHeading} />
+          <div className="about-contact-details">
+            <div className="about-contact-detail">
+              <span>{content.about.emailLabel}</span>
+              {content.contact.email ? (
+                <a href={`mailto:${content.contact.email}`}>{content.contact.email}</a>
+              ) : (
+                <p>{content.about.emailPlaceholder}</p>
+              )}
+            </div>
+            <div className="about-contact-detail">
+              <span>{content.about.whatsappLabel}</span>
+              <p>{content.contact.whatsapp || content.about.whatsappPlaceholder}</p>
+            </div>
+          </div>
+        </div>
+        <div className="about-contact-image">
+          <img src="/images/pexels-artempodrez-6779567.jpg" alt={content.about.contactImageAlt} />
+        </div>
       </section>
 
       <section className="about-section about-route">
@@ -24,6 +42,25 @@ export default function AboutPage({ content }) {
               {content.about.points.map((point) => <li key={point}><span aria-hidden="true">✓</span>{point}</li>)}
             </ul>
             <Link className="inline-link" to="/services">{content.home.servicesTitle}<span aria-hidden="true">↗</span></Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="faq-section">
+        <div className="section-wrap faq-layout">
+          <div className="faq-intro">
+            <p className="eyebrow">{content.faq.eyebrow}</p>
+            <h2>{content.faq.title}</h2>
+            <p>{content.faq.intro}</p>
+            <Link className="inline-link" to="/#contact">{content.faq.action}<span aria-hidden="true">↗</span></Link>
+          </div>
+          <div className="faq-list">
+            {content.faq.items.map((item) => (
+              <details className="faq-item" key={item.question}>
+                <summary>{item.question}<span aria-hidden="true">+</span></summary>
+                <p>{item.answer}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>

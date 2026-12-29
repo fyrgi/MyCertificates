@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import PageTitle from '../components/PageTitle'
 import ServiceCard from '../components/ServiceCard'
 
 export default function HomePage({ content }) {
@@ -6,8 +7,7 @@ export default function HomePage({ content }) {
     <>
       <section className="hero section-wrap" id="top">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" />{content.hero.eyebrow}</p>
-          <h1>{content.hero.title}</h1>
+          <PageTitle eyebrow={content.hero.eyebrow} title={content.hero.title} />
           <p className="hero-description">{content.hero.description}</p>
           <div className="hero-actions">
             <Link className="button button-primary" to="/#contact">{content.hero.primaryAction}<span aria-hidden="true">↗</span></Link>
@@ -22,22 +22,6 @@ export default function HomePage({ content }) {
           <span className="hero-orbit orbit-one" aria-hidden="true" />
           <span className="hero-orbit orbit-two" aria-hidden="true" />
           <img src="/images/woman1.png" alt="" fetchPriority="high" />
-          <div className="floating-note">
-            <span className="floating-note-mark" aria-hidden="true">✓</span>
-            <span>{content.hero.imageNote}</span>
-          </div>
-          <span className="hero-caption">{content.hero.imageCaption}</span>
-        </div>
-      </section>
-
-      <section className="trust-strip" aria-label={content.trustLabel}>
-        <div className="trust-inner">
-          <span>{content.trustLabel}</span>
-          <strong>{content.trustItems[0]}</strong>
-          <span className="trust-divider" aria-hidden="true" />
-          <strong>{content.trustItems[1]}</strong>
-          <span className="trust-divider" aria-hidden="true" />
-          <strong>{content.trustItems[2]}</strong>
         </div>
       </section>
 
@@ -50,10 +34,9 @@ export default function HomePage({ content }) {
           <p className="section-intro">{content.home.servicesIntro}</p>
         </div>
         <div className="service-grid">
-          {content.services.items.map((service, index) => (
+          {content.services.items.slice(0, 4).map((service) => (
             <ServiceCard
               content={content}
-              index={index}
               key={service.slug}
               service={service}
             />
@@ -80,44 +63,6 @@ export default function HomePage({ content }) {
         </div>
       </section>
 
-      <section className="section-wrap process-section">
-        <div className="section-heading process-heading">
-          <div>
-            <p className="eyebrow">{content.process.eyebrow}</p>
-            <h2>{content.home.processTitle}</h2>
-          </div>
-          <p className="section-intro">{content.process.intro}</p>
-        </div>
-        <div className="process-grid">
-          {content.process.steps.map((step, index) => (
-            <article className="process-step" key={step.title}>
-              <span className="step-number">{String(index + 1).padStart(2, '0')}</span>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="faq-section">
-        <div className="section-wrap faq-layout">
-          <div className="faq-intro">
-            <p className="eyebrow">{content.faq.eyebrow}</p>
-            <h2>{content.home.faqTitle}</h2>
-            <p>{content.faq.intro}</p>
-            <Link className="inline-link" to="/#contact">{content.faq.action}<span aria-hidden="true">↗</span></Link>
-          </div>
-          <div className="faq-list">
-            {content.faq.items.map((item) => (
-              <details className="faq-item" key={item.question}>
-                <summary>{item.question}<span aria-hidden="true">+</span></summary>
-                <p>{item.answer}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="section-wrap contact-section" id="contact">
         <div className="contact-card">
           <div>
@@ -126,7 +71,7 @@ export default function HomePage({ content }) {
             <p>{content.contact.description}</p>
           </div>
           {content.contact.email ? (
-            <a className="button button-light" href={`mailto:${content.contact.email}`}>
+            <a className="button button-light" href="/about">
               {content.contact.action}<span aria-hidden="true">↗</span>
             </a>
           ) : (

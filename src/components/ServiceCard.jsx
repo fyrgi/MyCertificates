@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom'
-import { serviceImages } from '../data/serviceImages'
+import { homeServiceImages } from '../data/serviceImages'
 
-export default function ServiceCard({ content, service, index }) {
+export default function ServiceCard({ content, service }) {
   return (
     <article className="service-card">
       <div className="service-image-wrap">
-        <img src={serviceImages[index]} alt="" loading="lazy" />
+        <img src={homeServiceImages[service.slug]} alt="" loading="lazy" />
       </div>
       <div className="service-card-content">
         <h3>{service.title}</h3>

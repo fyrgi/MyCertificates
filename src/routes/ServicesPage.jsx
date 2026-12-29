@@ -1,56 +1,48 @@
 import { Link } from 'react-router-dom'
+import PageTitle from '../components/PageTitle'
 import { serviceImages } from '../data/serviceImages'
 import './ServicePage.css'
+
 export default function ServicesPage({ content }) {
   return (
     <>
-      <section className="page-intro section-wrap">
-        <p className="eyebrow"><span className="eyebrow-dot" />{content.services.pageEyebrow}</p>
-        <h1>{content.services.pageTitle}</h1>
+      <section className="services-page-intro section-wrap">
+        <PageTitle eyebrow={content.services.pageEyebrow} title={content.services.pageTitle} />
         <p className="page-lead">{content.services.pageIntro}</p>
       </section>
 
-      <nav className="service-jump-nav section-wrap" aria-label={content.services.jumpLabel}>
-        <span className="service-label">{content.services.jumpLabel}:</span>
+      <div className="section-wrap service-catalogue">
         {content.services.items.map((service) => (
-          <a href={`#${service.slug}`} key={service.slug}>{service.title}</a>
-        ))}
-      </nav>
-
-      <div className="section-wrap service-detail-list">
-        {content.services.items.map((service, index) => (
-          <section className="service-detail-section" id={service.slug} key={service.slug}>
-            <div className="service-detail-visual">
-              <img src={serviceImages[index]} alt="" loading="lazy" />
+          <article className="service-catalogue-card" id={service.slug} key={service.slug}>
+            <div className={`service-catalogue-media${service.slug === 'mtd-income-tax' ? ' service-catalogue-media--illustration' : ''}`}>
+              {service.slug === 'cis' ? (
+                <div className="service-cis-art" aria-hidden="true">
+                  <svg viewBox="0 0 120 120" focusable="false">
+                    <path d="M22 96h76M38 96V27h11v69M43 27h59M54 27l20 17h27M74 44v15M96 44v15M68 59h34M74 59v37M96 59v37M34 38h15M34 50h15M34 62h15M34 74h15" />
+                    <path d="M98 22v22M91 22h14M101 44l-3 6h6z" />
+                  </svg>
+                </div>
+              ) : (
+                <img src={serviceImages[service.slug]} alt="" loading="lazy" />
+              )}
             </div>
-            <div className="service-detail-copy">
-              <p className="eyebrow">{content.services.pageEyebrow}</p>
+            <div className="service-catalogue-copy">
               <h2>{service.title}</h2>
               <p className="service-summary">{service.summary}</p>
-              <h3>{content.services.detailsHeading}</h3>
-              <p>{service.details}</p>
-              <h3>{content.services.includedLabel}</h3>
-              <ul className="detail-points">
-                {service.points.map((point) => <li key={point}>{point}</li>)}
-              </ul>
               <Link className="inline-link" to="/#contact">
                 {content.services.serviceAction}<span aria-hidden="true">↗</span>
               </Link>
             </div>
-          </section>
+          </article>
         ))}
       </div>
 
-      <section className="section-wrap page-end-cta">
-        <div>
-          <h2>{content.services.bottomTitle}</h2>
-          <p>{content.services.bottomText}</p>
-        </div>
-        <Link className="button button-primary" to="/#contact">
-          {content.services.serviceAction}<span aria-hidden="true">↗</span>
+      <section className="section-wrap service-page-contact">
+        <p>{content.services.bottomText}</p>
+        <Link className="inline-link" to="/#contact">
+          {content.services.bottomAction}<span aria-hidden="true">↗</span>
         </Link>
       </section>
-      <p className="section-wrap page-note">{content.services.note}</p>
     </>
   )
 }
