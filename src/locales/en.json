@@ -14,7 +14,15 @@
     "home": "Home",
     "services": "Services",
     "ukProperty": "UK property",
-    "about": "About us"
+    "about": "About us",
+    "freeAgentLogin": "freeAgent Login"
+  },
+  "freeAgent": {
+    "link": "https://login.freeagent.com/login",
+    "logoImg": "",
+    "logoAlt": "",
+    "partnerImg": "",
+    "partnerAlt": ""
   },
   "pageTitles": {
     "home": "Home",
@@ -127,6 +135,8 @@
     "emailPlaceholder": "Email address will be added",
     "whatsappLabel": "WhatsApp",
     "whatsappPlaceholder": "Phone number will be added",
+    "hoursTitle": "Hours",
+    "contactHours": "10:00-18:00 (GMT)",
     "contactImageAlt": "Temporary contact section image",
     "storyHeading": "Built around clear conversations",
     "eyebrow": "A little about the service",
@@ -139,7 +149,9 @@
       "Support in Bulgarian and English"
     ],
     "action": "Tell me what you need",
-    "imageCaption": "Thoughtful details make the bigger picture clearer"
+    "imageCaption": "Thoughtful details make the bigger picture clearer",
+    "icoRegistered": "Information Commissioner’s Office (ICO) Registered",
+    "icoText": "We are fully ICO registered and adhere to all obligations under the UK GDPR and Data Protection Act 2018 to ensure personal data is handled securely and lawfully."
   },
   "process": {
     "eyebrow": "Getting started",
@@ -190,8 +202,9 @@
     "description": "Have a question or want to talk through your accounting needs? Get in touch and tell me a little about your business.",
     "action": "Contact",
     "email": "info@mycertificates.co.uk",
-    "whatsapp": "",
-    "missing": "Add a verified email address or contact link before publishing."
+    "whatsapp": "+44 333 577 0601",
+    "otherWays": "Other ways",
+    "tariff": "* цена на разговор според тарифния ви план за разговори с UK."
   },
   "footer": {
     "tagline": "Accounting support in Bulgarian and English."

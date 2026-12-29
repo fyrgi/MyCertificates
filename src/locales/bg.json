@@ -13,8 +13,16 @@
   "nav": {
     "home": "Начало",
     "services": "Услуги",
-    "ukProperty": "Имоти в Обединеното кралство",
-    "about": "За нас"
+    "ukProperty": "Имоти в OK",
+    "about": "За нас",
+    "freeAgentLogin": "freeAgent вход"
+  },
+  "freeAgent": {
+    "link": "https://login.freeagent.com/login",
+    "logoImg": "",
+    "logoAlt": "",
+    "partnerImg": "",
+    "partnerAlt": ""
   },
   "pageTitles": {
     "home": "Начало",
@@ -123,10 +131,12 @@
     "pageTitle": "За MyCertificates",
     "pageEyebrow": "За нас",
     "contactHeading": "За контакт",
-    "emailLabel": "Имейл",
+    "emailLabel": "E-mail",
     "emailPlaceholder": "Имейл адресът ще бъде добавен",
     "whatsappLabel": "WhatsApp",
     "whatsappPlaceholder": "Телефонният номер ще бъде добавен",
+    "hoursTitle": "Работно време",
+    "contactHours": "10:00-18:00 (GMT)",
     "contactImageAlt": "Временно изображение за секцията за контакт",
     "storyHeading": "Изградено върху ясни разговори",
     "eyebrow": "За услугата",
@@ -139,7 +149,9 @@
       "Обслужване на български и английски"
     ],
     "action": "Споделете от какво имате нужда",
-    "imageCaption": "Вниманието към детайла изяснява цялостната картина"
+    "imageCaption": "Вниманието към детайла изяснява цялостната картина",
+    "icoRegistered": "Information Commissioner’s Office (ICO) Registered",
+    "icoTooltipText": "We are ICO registered."
   },
   "process": {
     "eyebrow": "Първи стъпки",
@@ -190,8 +202,9 @@
     "description": "Имате въпрос или искате да обсъдим счетоводните ви нужди? Свържете се с мен и разкажете накратко за бизнеса си.",
     "action": "За контакт",
     "email": "info@mycertificates.co.uk",
-    "whatsapp": "",
-    "missing": "Добавете потвърден имейл адрес или връзка за контакт преди публикуване."
+    "whatsapp": "+44 333 577 0601",
+    "otherWays": "Други начини",
+    "tariff": "* цена на разговор според тарифния ви план за разговори с UK."
   },
   "footer": {
     "tagline": "Счетоводна подкрепа на български и английски."

@@ -3,11 +3,47 @@
 }
 
 .footer-inner {
-  min-height: 78px;
+  padding-block: 24px 28px;
+}
+
+.footer-partners {
+  min-height: 112px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  gap: clamp(32px, 7vw, 88px);
+  padding: 0 16px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.footer-partners img {
+  display: block;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-partner-freeagent {
+  max-width: 190px;
+  max-height: 60px;
+}
+
+.footer-partner-badge {
+  max-width: 122px;
+  max-height: 96px;
+}
+
+.footer-partner-ico {
+  max-width: 82px;
+  max-height: 82px;
+}
+
+.footer-content {
+  min-height: 78px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
   gap: 22px;
+  padding-top: 20px;
 }
 
 .footer-brand {
@@ -19,7 +55,7 @@
   height: 56px;
 }
 
-.footer-inner > p {
+.footer-content > p {
   margin: 0;
   color: var(--muted);
   font-size: 16px;
@@ -38,18 +74,63 @@
   color: var(--ink);
 }
 
-.footer-inner small {
+.footer-content small {
   color: var(--muted);
   font-size: 15px;
   white-space: nowrap;
 }
 
+@media (max-width: 920px) {
+  .footer-content {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .footer-content > p {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .footer-nav {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .footer-content small {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
 @media (max-width: 680px) {
   .footer-inner {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 10px 16px;
-    padding-block: 16px;
+    padding-block: 18px 22px;
+  }
+
+  .footer-partners {
+    min-height: 96px;
+    gap: clamp(20px, 8vw, 42px);
+    padding: 0 4px 18px;
+  }
+
+  .footer-partner-freeagent {
+    max-width: 150px;
+    max-height: 48px;
+  }
+
+  .footer-partner-badge {
+    max-width: 92px;
+    max-height: 74px;
+  }
+
+  .footer-partner-ico {
+    max-width: 64px;
+    max-height: 64px;
   }
 
   .footer-brand {
@@ -61,21 +142,37 @@
     max-width: 175px;
   }
 
-  .footer-inner > p,
+  .footer-content {
+    min-height: 0;
+    gap: 10px 16px;
+    padding-top: 16px;
+  }
+
   .footer-nav {
     grid-column: 1 / -1;
-  }
-
-  .footer-inner > p {
-    grid-row: 2;
-  }
-
-  .footer-nav {
     grid-row: 3;
   }
 
-  .footer-inner small {
+  .footer-content small {
     grid-column: 2;
     grid-row: 1;
+  }
+}
+
+@media (max-width: 380px) {
+  .footer-partners {
+    gap: 16px;
+  }
+
+  .footer-partner-freeagent {
+    max-width: 126px;
+  }
+
+  .footer-partner-badge {
+    max-width: 78px;
+  }
+
+  .footer-partner-ico {
+    max-width: 54px;
   }
 }

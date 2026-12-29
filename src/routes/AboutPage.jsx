@@ -4,30 +4,41 @@ import PageTitle from '../components/PageTitle'
 export default function AboutPage({ content }) {
   return (
     <>
-      <section className="about-contact-hero section-wrap">
-        <div className="about-contact-copy">
-          <PageTitle eyebrow={content.about.pageEyebrow} title={content.about.contactHeading} />
-          <div className="about-contact-details">
-            <div className="about-contact-detail">
-              <span>{content.about.emailLabel}</span>
-              {content.contact.email ? (
-                <a href={`mailto:${content.contact.email}`}>{content.contact.email}</a>
-              ) : (
-                <p>{content.about.emailPlaceholder}</p>
-              )}
+      <section className="section-bg--page">
+        <div className="about-contact-hero section-wrap">
+          <div className="about-contact-copy">
+            <PageTitle eyebrow={content.about.pageEyebrow} title={content.about.contactHeading} />
+            <div className="about-contact-details">
+              <div className="about-contact-detail">
+                <span>{content.about.emailLabel}</span>
+                {content.contact.email ? (
+                  <a href={`mailto:${content.contact.email}`}>{content.contact.email}</a>
+                ) : (
+                  <p>{content.about.emailPlaceholder}</p>
+                )}
+              </div>
+              <div className="about-contact-detail">
+                <span>{content.about.whatsappLabel}</span>
+                <p>{content.contact.whatsapp || content.about.whatsappPlaceholder}</p>
+              </div>
+              <div className="about-contact-detail">
+                <span>{content.contact.otherWays}</span>
+                <p>{content.about.contactHours}</p>
+              </div> 
+              <div className="about-contact-detail">
+                <span>{content.about.hoursTitle}</span>
+                <p>{content.about.contactHours}</p>
+              </div>
             </div>
-            <div className="about-contact-detail">
-              <span>{content.about.whatsappLabel}</span>
-              <p>{content.contact.whatsapp || content.about.whatsappPlaceholder}</p>
-            </div>
+            <p>{content.contact.tariff}</p>
           </div>
-        </div>
-        <div className="about-contact-image">
-          <img src="/images/pexels-artempodrez-6779567.jpg" alt={content.about.contactImageAlt} />
+          <div className="about-contact-image">
+            <img src="/images/pexels-artempodrez-6779567.jpg" alt={content.about.contactImageAlt} />
+          </div>
         </div>
       </section>
 
-      <section className="about-section about-route">
+      <section className="about-section about-route section-bg--surface">
         <div className="section-wrap about-layout">
           <div className="about-visual">
             <img src="/images/bunch-of-things.png" alt="" loading="lazy" />
@@ -46,7 +57,7 @@ export default function AboutPage({ content }) {
         </div>
       </section>
 
-      <section className="faq-section">
+      <section className="faq-section section-bg--alt">
         <div className="section-wrap faq-layout">
           <div className="faq-intro">
             <p className="eyebrow">{content.faq.eyebrow}</p>

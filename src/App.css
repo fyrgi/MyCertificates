@@ -754,6 +754,18 @@ h2 {
   line-height: 1.65;
 }
 
+.section-bg--page {
+  background: var(--page);
+}
+
+.section-bg--surface {
+  background: var(--surface);
+}
+
+.section-bg--alt {
+  background: var(--surface-alt);
+}
+
 @media (max-width: 920px) {
   .hero {
     min-height: 480px;
