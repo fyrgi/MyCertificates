@@ -19,9 +19,8 @@ export default function UkPropertyPage({ content }) {
 
       <section className="section-bg--surface">
         <div className="section-wrap property-sections">
-          {content.ukProperty.sections.map((section, index) => (
+          {content.ukProperty.sections.map((section) => (
             <article className="property-card" key={section.title}>
-              <span className="step-number">{String(index + 1).padStart(2, '0')}</span>
               <h2>{section.title}</h2>
               <p>{section.description}</p>
               <ul className="detail-points">
@@ -29,18 +28,6 @@ export default function UkPropertyPage({ content }) {
               </ul>
             </article>
           ))}
-        </div>
-      </section>
-
-      <section className="section-bg--alt">
-        <div className="section-wrap page-end-cta">
-          <div>
-            <h2>{content.ukProperty.action}</h2>
-            <p>{content.ukProperty.notice}</p>
-          </div>
-          <Link className="button button-primary" to="/#contact">
-            {content.contact.action}<span aria-hidden="true">↗</span>
-          </Link>
         </div>
       </section>
     </>

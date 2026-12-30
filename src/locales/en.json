@@ -70,7 +70,8 @@
         "slug": "sole-traders",
         "title": "Accounting for sole traders (self-employed)",
         "summary": "Bookkeeping and preparing self assessment tax return.",
-        "description": "A sole trader is a self-employed person who runs a business personally, rather than through a limited company. Sole trader businesses are simpler to run and involve less paperwork, but provide less protection than a limited company. As a sole trader, you are personally responsible for all business debts, and you cannot run the business in partnership. Your business income is taxed as personal income, so it may be more tax-efficient to operate through a limited company. The more you earn, the more important it may be to consider converting your sole trader business to a limited company (Ltd). This is one reason many businesses start as sole traders and move to a limited company when the time is right."
+        "question": "What is a sole trader?",
+        "description": "A sole trader is a self-employed person who runs a business personally, rather than through a limited company. Sole trader businesses are simpler to run and involve less paperwork, but provide less protection than a limited company. As a sole trader, you are personally responsible for all business debts. Your business income is taxed as personal income. This is one reason many businesses start as sole traders and move to a limited company when the time is right."
       },
       {
         "slug": "payroll-paye",
@@ -84,7 +85,7 @@
         "title": "VAT returns",
         "summary": "Keep VAT records organised and prepare returns using your business records.",
         "question": "",
-        "description": "If your business's annual sales exceed £90,000, you are legally required to register for VAT with HMRC. You may also choose to register voluntarily below that threshold, depending on your circumstances. The UK also has a Flat Rate Scheme, which may be suitable in some situations. Get in touch with your questions and we will do our best to answer clearly."
+        "description": "If your business's annual sales exceed a certain amount, you are legally required to register for VAT with HMRC. You may also choose to register voluntarily below that threshold, depending on your circumstances. The UK also has a Flat Rate Scheme, which may be suitable in some situations. Get in touch with your questions and we will do our best to answer clearly."
       },
       {
         "slug": "mtd-income-tax",
@@ -118,7 +119,6 @@
     "pageTitle": "UK property accounting support",
     "eyebrow": "UK property",
     "title": "A clearer view of your UK property finances.",
-    "intro": "A mockup of information for people with UK property income. Use this page to explain the specific support MyCertificates offers to landlords and property owners.",
     "imageAlt": "Illustration of accounting documents and a financial checklist",
     "sections": [
       {
@@ -136,9 +136,7 @@
         "description": "Discuss your situation before deciding whether the requested support is within scope.",
         "points": ["A first conversation about your circumstances", "Clear next steps and agreed scope", "Referral elsewhere if specialist advice is needed"]
       }
-    ],
-    "notice": "Mockup text: confirm the exact services, eligibility, and UK tax wording with the accountant before publishing.",
-    "action": "Discuss UK property support"
+    ]
   },
   "about": {
     "pageTitle": "About MyCertificates",
