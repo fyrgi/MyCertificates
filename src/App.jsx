@@ -80,7 +80,7 @@ function App() {
   }, [language, theme])
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <RoutedSite
         content={content}
         language={language}

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import PageTitle from '../components/PageTitle'
 import ServiceCard from '../components/ServiceCard'
+import { publicAssetUrl } from '../utils/publicAssetUrl'
 
 export default function HomePage({ content }) {
   return (
@@ -18,7 +19,7 @@ export default function HomePage({ content }) {
           <div className="hero-art" aria-label={content.hero.imageAlt} role="img">
             <span className="hero-orbit orbit-one" aria-hidden="true" />
             <span className="hero-orbit orbit-two" aria-hidden="true" />
-            <img src="/images/woman1.png" alt="" fetchPriority="high" />
+            <img src={publicAssetUrl('/images/woman1.png')} alt="" fetchPriority="high" />
           </div>
         </div>
       </section>
@@ -47,7 +48,7 @@ export default function HomePage({ content }) {
       <section className="about-section section-bg--alt" id="about">
         <div className="section-wrap about-layout">
           <div className="about-visual">
-            <img src="/images/bunch-of-things-gbp.png" alt="" loading="lazy" />
+            <img src={publicAssetUrl('/images/bunch-of-things-gbp.png')} alt="" loading="lazy" />
           </div>
           <div className="about-copy">
             <p className="eyebrow">{content.about.eyebrow}</p>
@@ -71,9 +72,9 @@ export default function HomePage({ content }) {
               <p>{content.contact.description}</p>
             </div>
             {content.contact.email ? (
-              <a className="button button-light" href="/about">
+              <Link className="button button-light" to="/about">
                 {content.contact.action}<span aria-hidden="true">↗</span>
-              </a>
+              </Link>
             ) : (
               <p className="contact-missing">{content.contact.missing}</p>
             )}

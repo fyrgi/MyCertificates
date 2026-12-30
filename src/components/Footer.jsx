@@ -1,4 +1,5 @@
 import { Link, NavLink } from 'react-router-dom'
+import { publicAssetUrl } from '../utils/publicAssetUrl'
 import './Footer.css'
 
 export default function Footer({ content }) {
@@ -6,13 +7,13 @@ export default function Footer({ content }) {
     <footer className="site-footer">
       <div className="section-wrap footer-inner">
         <div className="footer-partners" role="group" aria-label="Professional partners and registrations">
-          <img className="footer-partner-freeagent" src="/images/partner-freeagent.png" alt="FreeAgent partner" />
-          <img className="footer-partner-badge" src="/images/freeagent-silver-partner-badge.png" alt="FreeAgent Silver Partner" />
-          <img className="footer-partner-ico" src="/images/ICO_Registered-300x300.png" alt="Registered with the ICO" />
+          <img className="footer-partner-freeagent" src={publicAssetUrl('/images/partner-freeagent.png')} alt="FreeAgent partner" />
+          <img className="footer-partner-badge" src={publicAssetUrl('/images/freeagent-silver-partner-badge.png')} alt="FreeAgent Silver Partner" />
+          <img className="footer-partner-ico" src={publicAssetUrl('/images/ICO_Registered-300x300.png')} alt="Registered with the ICO" />
         </div>
         <div className="footer-content">
           <Link className="brand footer-brand" to="/" aria-label={content.brand}>
-            <img src="/images/MC-gold.png" alt="" />
+            <img src={publicAssetUrl('/images/MC-gold.png')} alt="" />
           </Link>
           <p>{content.footer.tagline}</p>
           <nav className="footer-nav" aria-label={content.navigationLabel}>

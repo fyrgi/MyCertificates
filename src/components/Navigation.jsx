@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import { publicAssetUrl } from '../utils/publicAssetUrl'
 import './Navigation.css'
 
 export default function Navigation({ content, language, setLanguage, theme, setTheme }) {
@@ -15,7 +16,7 @@ export default function Navigation({ content, language, setLanguage, theme, setT
       <a className="skip-link" href="#main">{content.skipLink}</a>
       <header className="site-header">
         <Link className="brand" to="/" aria-label={content.brand}>
-          <img src="/images/MC-gold.png" alt="" />
+          <img src={publicAssetUrl('/images/MC-gold.png')} alt="" />
         </Link>
         <nav
           id="main-navigation"

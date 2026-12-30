@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import PageTitle from '../components/PageTitle'
 import { serviceImages } from '../data/serviceImages'
+import { publicAssetUrl } from '../utils/publicAssetUrl'
 import './ServicePage.css'
 
 const serviceSectionBackgrounds = ['section-bg--surface', 'section-bg--alt']
@@ -20,7 +21,7 @@ export default function ServicesPage({ content }) {
             <p className="page-lead">{content.services.pageIntro}</p>
           </div>
           <div className="page-hero-visual">
-              <img className="page-hero-image page-hero-image--contain" src="/images/woman-services.png" alt={content.services.imageAlt} />
+              <img className="page-hero-image page-hero-image--contain" src={publicAssetUrl('/images/woman-services.png')} alt={content.services.imageAlt} />
           </div>
         </div>
       </section>
@@ -34,7 +35,7 @@ export default function ServicesPage({ content }) {
             {row.map((service) => (
               <article className="service-catalogue-card" id={service.slug} key={service.slug}>
                 <div className="service-catalogue-media">
-                  <img src={serviceImages[service.slug]} alt="" loading="lazy" />
+                  <img src={publicAssetUrl(serviceImages[service.slug])} alt="" loading="lazy" />
                 </div>
                 <div className="service-catalogue-copy">
                   <h2>{service.title}</h2>

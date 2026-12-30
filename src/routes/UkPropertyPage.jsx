@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import PageTitle from '../components/PageTitle'
+import { publicAssetUrl } from '../utils/publicAssetUrl'
 
 export default function UkPropertyPage({ content }) {
   return (
@@ -11,7 +12,7 @@ export default function UkPropertyPage({ content }) {
             <p className="page-lead">{content.ukProperty.intro}</p>
           </div>
           <div className="page-hero-visual">
-            <img className="page-hero-image page-hero-image--contain" src="/images/woman-property.png" alt={content.ukProperty.imageAlt} />
+            <img className="page-hero-image page-hero-image--contain" src={publicAssetUrl('/images/woman-property.png')} alt={content.ukProperty.imageAlt} />
           </div>
         </div>
       </section>

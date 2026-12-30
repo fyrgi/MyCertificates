@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom'
 import { homeServiceImages } from '../data/serviceImages'
+import { publicAssetUrl } from '../utils/publicAssetUrl'
 
 export default function ServiceCard({ content, service }) {
   return (
     <article className="service-card">
       <div className="service-image-wrap">
-        <img src={homeServiceImages[service.slug]} alt="" loading="lazy" />
+        <img src={publicAssetUrl(homeServiceImages[service.slug])} alt="" loading="lazy" />
       </div>
       <div className="service-card-content">
         <h3>{service.title}</h3>
