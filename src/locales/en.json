@@ -118,9 +118,20 @@
   "ukProperty": {
     "pageTitle": "UK property accounting support",
     "eyebrow": "UK property",
-    "title": "A clearer view of your UK property finances.",
+    "title": "Accounting for rental income for private landlords",
     "imageAlt": "Illustration of accounting documents and a financial checklist",
+    "contentImageAlt": "Illustration of three houses",
     "sections": [
+      {
+        "title": "More about our service",
+        "description": "Every individual landlord is required to account for their rental income. We can support you with:",
+        "points": [
+          "An initial conversation about your circumstances",
+          "Agreeing the scope of work",
+          "Working with your income and expense documents",
+          "Submitting your return to HMRC"
+        ]
+      },
       {
         "title": "Rental records and expenses",
         "description": "Keep rental income, property-related costs, and supporting records together, ready for review.",
@@ -130,12 +141,7 @@
         "title": "Property income reporting",
         "description": "Understand what information may be needed when preparing property income figures for reporting.",
         "points": ["Reviewing the records available", "Organising figures for the relevant period", "Clarifying what still needs to be provided"]
-      },
-      {
-        "title": "Questions about your property",
-        "description": "Discuss your situation before deciding whether the requested support is within scope.",
-        "points": ["A first conversation about your circumstances", "Clear next steps and agreed scope", "Referral elsewhere if specialist advice is needed"]
-      }
+      }      
     ]
   },
   "about": {
