@@ -44,21 +44,21 @@ export default function HomePage({ content }) {
           </div>
         </div>
       </section>
-
-      <section className="about-section section-bg--alt" id="about">
-        <div className="section-wrap about-layout">
-          <div className="about-visual">
-            <img src={publicAssetUrl('/images/bunch-of-things-gbp.png')} alt="" loading="lazy" />
+      
+      <section className="faq-section section-bg--alt">
+        <div className="section-wrap faq-layout">
+          <div className="faq-intro">
+            <p className="eyebrow">{content.faq.eyebrow}</p>
+            <h2>{content.faq.title}</h2>
+            <p>{content.faq.intro}</p>
           </div>
-          <div className="about-copy">
-            <p className="eyebrow">{content.about.eyebrow}</p>
-            <h2>{content.about.title}</h2>
-            <p className="about-lead">{content.about.lead}</p>
-            <p>{content.about.description}</p>
-            <ul className="about-points">
-              {content.about.points.map((point) => <li key={point}><span aria-hidden="true">✓</span>{point}</li>)}
-            </ul>
-            <Link className="inline-link" to="/about">{content.home.aboutAction}<span aria-hidden="true">↗</span></Link>
+          <div className="faq-list">
+            {content.faq.items.map((item) => (
+              <details className="faq-item" key={item.question}>
+                <summary>{item.question}<span aria-hidden="true">+</span></summary>
+                <p>{item.answer}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
