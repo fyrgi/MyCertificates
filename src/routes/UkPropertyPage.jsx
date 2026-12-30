@@ -10,8 +10,8 @@ export default function UkPropertyPage({ content }) {
             <PageTitle eyebrow={content.ukProperty.eyebrow} title={content.ukProperty.title} />
             <p className="page-lead">{content.ukProperty.intro}</p>
           </div>
-          <div className="property-visual">
-            <img src="/images/folder-money.png" alt={content.ukProperty.imageAlt} />
+          <div className="page-hero-visual">
+            <img className="page-hero-image page-hero-image--contain" src="/images/woman-property.png" alt={content.ukProperty.imageAlt} />
           </div>
         </div>
       </section>

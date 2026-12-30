@@ -69,6 +69,7 @@
   font-size: 14px;
 }
 
+
 .footer-nav a:hover,
 .footer-nav a[aria-current="page"] {
   color: var(--ink);
@@ -78,6 +79,15 @@
   color: var(--muted);
   font-size: 15px;
   white-space: nowrap;
+}
+
+.footer-notice {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 24px 18px 0px;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 @media (max-width: 920px) {

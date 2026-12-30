@@ -18,8 +18,8 @@ export default function AboutPage({ content }) {
                 )}
               </div>
               <div className="about-contact-detail">
-                <span>{content.about.whatsappLabel}</span>
-                <p>{content.contact.whatsapp || content.about.whatsappPlaceholder}</p>
+                <span>{content.about.phoneLabel}</span>
+                <p>{content.contact.phone || content.about.phonePlaceholder}</p>
               </div>
               <div className="about-contact-detail">
                 <span>{content.contact.otherWays}</span>
@@ -32,8 +32,8 @@ export default function AboutPage({ content }) {
             </div>
             <p>{content.contact.tariff}</p>
           </div>
-          <div className="about-contact-image">
-            <img src="/images/pexels-artempodrez-6779567.jpg" alt={content.about.contactImageAlt} />
+          <div className="page-hero-visual">
+            <img className="page-hero-image page-hero-image--cover" src="/images/woman-contact.png" alt={content.about.contactImageAlt} />
           </div>
         </div>
       </section>
@@ -41,8 +41,7 @@ export default function AboutPage({ content }) {
       <section className="about-section about-route section-bg--surface">
         <div className="section-wrap about-layout">
           <div className="about-visual">
-            <img src="/images/bunch-of-things.png" alt="" loading="lazy" />
-            <p className="visual-caption">{content.about.imageCaption}</p>
+            <img src="/images/bunch-of-things-gbp.png" alt="" loading="lazy" />
           </div>
           <div className="about-copy">
             <p className="eyebrow">{content.about.pageEyebrow}</p>

@@ -58,14 +58,38 @@
     "intro": "Accounting support for sole traders and limited companies.",
     "pageEyebrow": "Services",
     "pageTitle": "Services for your business",
-    "pageIntro": "A clear list of accounting support, from tax and VAT to payroll and consultations.",
+    "pageIntro": "Accounting support, from tax and VAT to payroll and consultations.",
+    "serviceImgAlt": "Visual of growing",
     "openService": "View service",
-    "serviceAction": "Ask about this service",
+    "showMore": "Show more",
+    "showLess": "Show less",
     "items": [
       {
         "slug": "sole-traders",
         "title": "Accounting for sole traders (self-employed)",
-        "summary": "Keep business records organised and get support with your self-assessment tax return."
+        "summary": "Keep business records organised and get support with your self-assessment tax return.",
+        "description": "A sole trader is a self-employed person who runs a business personally, rather than through a limited company. Sole trader businesses are simpler to run and involve less paperwork, but provide less protection than a limited company. As a sole trader, you are personally responsible for all business debts, and you cannot run the business in partnership. Your business income is taxed as personal income, so it may be more tax-efficient to operate through a limited company. The more you earn, the more important it may be to consider converting your sole trader business to a limited company (Ltd). This is one reason many businesses start as sole traders and move to a limited company when the time is right."
+      },
+       {
+        "slug": "limited-companies",
+        "title": "Accounting for limited companies (Ltd.)",
+        "summary": "Support with company accounts and the regular accounting responsibilities of running a Ltd.",
+        "question": "What is a limited company (Ltd)?",
+        "description": "A limited company is a business registered with Companies House and run by its directors. You can be the sole director, or have several directors with different levels of ownership based on their shares in the company. Limited companies involve more paperwork and administration than sole traders, but offer greater protection because business liabilities belong to the company rather than to you personally. They can also offer more tax flexibility. Directors can choose to take income as a salary, dividends, or a combination of both."
+      },
+      {
+        "slug": "payroll-paye",
+        "title": "Payroll (Pay As You Earn - PAYE)",
+        "summary": "Run payroll and manage the regular reporting for your employees.",
+        "question": "",
+        "description": "UK employers are legally required to register for PAYE when they have more than one employee. Failing to meet this requirement may result in fines and penalties from HMRC."
+      },
+      {
+        "slug": "vat-returns",
+        "title": "VAT returns",
+        "summary": "Keep VAT records organised and prepare returns using your business records.",
+        "question": "",
+        "description": "If your business's annual sales exceed £90,000, you are legally required to register for VAT with HMRC. You may also choose to register voluntarily below that threshold, depending on your circumstances. The UK also has a Flat Rate Scheme, which may be suitable in some situations. Get in touch with your questions and we will do our best to answer clearly."
       },
       {
         "slug": "mtd-income-tax",
@@ -73,29 +97,23 @@
         "summary": "Get help with digital record-keeping and income tax submissions if MTD applies to you."
       },
       {
-        "slug": "limited-companies",
-        "title": "Accounting for limited companies (Ltd.)",
-        "summary": "Support with company accounts and the regular accounting responsibilities of running a Ltd."
-      },
-      {
-        "slug": "payroll-paye",
-        "title": "Payroll (Pay As You Earn - PAYE)",
-        "summary": "Run payroll and manage the regular reporting for your employees."
-      },
-      {
-        "slug": "vat-returns",
-        "title": "VAT returns",
-        "summary": "Keep VAT records organised and prepare returns using your business records."
-      },
-      {
         "slug": "cis",
         "title": "Construction Industry Scheme (CIS)",
         "summary": "Support with contractor and subcontractor records, deductions and CIS returns."
       },
       {
+        "slug": "company-registration",
+        "title": "Company registration",
+        "summary": "Company registration is the process of officially setting up a business.",
+        "question": "",
+        "description": "Limited companies, non-profit organisations, LLPs and charities register through Companies House. Sole traders register through HMRC."
+      },
+      {
         "slug": "consultations",
         "title": "Consultations",
-        "summary": "Discuss your accounts, tax questions and next steps in a one-to-one conversation."
+        "summary": "Discuss your accounts, tax questions and next steps in a one-to-one conversation.",
+        "question": "",
+        "description": "You can book a phone consultation about a topic you are interested in. Consultations are arranged in advance and take place at a scheduled time."
       }
     ],
     "bottomText": "Not sure which service you need? Get in touch and tell us what you’re looking for.",
@@ -134,7 +152,8 @@
     "emailLabel": "Email",
     "emailPlaceholder": "Email address will be added",
     "whatsappLabel": "WhatsApp",
-    "whatsappPlaceholder": "Phone number will be added",
+    "phoneLabel": "Phone*",
+    "phonePlaceholder": "Phone number will be added",
     "hoursTitle": "Hours",
     "contactHours": "10:00-18:00 (GMT)",
     "contactImageAlt": "Temporary contact section image",
@@ -149,7 +168,6 @@
       "Support in Bulgarian and English"
     ],
     "action": "Tell me what you need",
-    "imageCaption": "Thoughtful details make the bigger picture clearer",
     "icoRegistered": "Information Commissioner’s Office (ICO) Registered",
     "icoText": "We are fully ICO registered and adhere to all obligations under the UK GDPR and Data Protection Act 2018 to ensure personal data is handled securely and lawfully."
   },
@@ -202,7 +220,7 @@
     "description": "Have a question or want to talk through your accounting needs? Get in touch and tell me a little about your business.",
     "action": "Contact",
     "email": "info@mycertificates.co.uk",
-    "whatsapp": "+44 333 577 0601",
+    "phone": "+44 333 577 0601",
     "otherWays": "Other ways",
     "tariff": "* цена на разговор според тарифния ви план за разговори с UK."
   },

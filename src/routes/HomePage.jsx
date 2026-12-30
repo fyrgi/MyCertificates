@@ -51,8 +51,7 @@ export default function HomePage({ content }) {
       <section className="about-section section-bg--alt" id="about">
         <div className="section-wrap about-layout">
           <div className="about-visual">
-            <img src="/images/bunch-of-things.png" alt="" loading="lazy" />
-            <p className="visual-caption">{content.about.imageCaption}</p>
+            <img src="/images/bunch-of-things-gbp.png" alt="" loading="lazy" />
           </div>
           <div className="about-copy">
             <p className="eyebrow">{content.about.eyebrow}</p>

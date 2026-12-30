@@ -1,15 +1,18 @@
 export const serviceImages = {
-  'sole-traders': '/images/Sole-Trader-780x400.jpg',
-  'mtd-income-tax': '/images/Calc-sheet-ny.png',
-  'limited-companies': '/images/Sole-Trader-or-Limited-Company-Which-works-for-you-shutterstock_596322755.jpg',
-  'payroll-paye': '/images/pexels-mikhail-nilov-8296946.jpg',
-  'vat-returns': '/images/pexels-n-voitkevich-6863191.jpg',
-  consultations: '/images/pexels-artempodrez-6779567.jpg',
+  'sole-traders': '/images/st.png',
+  'mtd-income-tax': '/images/MTD-new-3.png',
+  'limited-companies': '/images/ltd.png',
+  'payroll-paye': '/images/Calculate.png',
+  'vat-returns': '/images/Taxes.png',
+  'cis': '/images/CIS-Construction-Industry-Scheme-Design-gbp-2.png',
+  'company-registration': '/images/Grow-with-your-business.jpeg',
+  'consultations': '/images/Grow.jpeg',
 }
 
 export const homeServiceImages = {
   'sole-traders': '/images/docs-pencil.png',
-  'mtd-income-tax': '/images/Calc-sheet-ny.png',
-  'limited-companies': '/images/folder-money.png',
+  'mtd-income-tax': '/images/folder-money-gbp.png',
+  'limited-companies': '/images/Calc-sheet-gbp.png',
   'payroll-paye': '/images/checklist.png',
+  'vat-returns': '/images/folder-money-gbp.png'
 }

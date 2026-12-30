@@ -26,17 +26,18 @@ function RouteEffects({ content }) {
     document.title = `${titles[location.pathname] || content.pageTitles.notFound} | ${content.brand}`
   }, [content, location.pathname])
 
-  /*useEffect(() => {
+  useEffect(() => {
     const frame = window.requestAnimationFrame(() => {
-      if (location.hash) {
-        document.getElementById(location.hash.slice(1))?.scrollIntoView()
-      } else {
-        window.scrollTo(0, 0)
-      }
+      const target = location.hash
+        ? document.getElementById(location.hash.slice(1))
+        : null
+
+      if (target) target.scrollIntoView()
+      else window.scrollTo(0, 0)
     })
 
     return () => window.cancelAnimationFrame(frame)
-  }, [location.hash, location.pathname, location.key])*/
+  }, [location.hash, location.pathname, location.key])
 
   return null
 }

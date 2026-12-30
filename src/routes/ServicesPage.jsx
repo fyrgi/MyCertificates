@@ -3,43 +3,69 @@ import PageTitle from '../components/PageTitle'
 import { serviceImages } from '../data/serviceImages'
 import './ServicePage.css'
 
+const serviceSectionBackgrounds = ['section-bg--surface', 'section-bg--alt']
+
 export default function ServicesPage({ content }) {
+  const serviceRows = Array.from(
+    { length: Math.ceil(content.services.items.length / 2) },
+    (_, index) => content.services.items.slice(index * 2, index * 2 + 2),
+  )
+
   return (
     <>
       <section className="section-bg--page">
-        <div className="services-page-intro section-wrap">
-          <PageTitle eyebrow={content.services.pageEyebrow} title={content.services.pageTitle} />
-          <p className="page-lead">{content.services.pageIntro}</p>
+        <div className="page-intro page-intro-grid section-wrap">
+          <div>
+            <PageTitle eyebrow={content.services.pageEyebrow} title={content.services.pageTitle} />
+            <p className="page-lead">{content.services.pageIntro}</p>
+          </div>
+          <div className="page-hero-visual">
+              <img className="page-hero-image page-hero-image--contain" src="/images/woman-services.png" alt={content.services.imageAlt} />
+          </div>
         </div>
       </section>
 
-      <section className="section-bg--surface">
-        <div className="section-wrap service-catalogue">
-          {content.services.items.map((service) => (
-            <article className="service-catalogue-card" id={service.slug} key={service.slug}>
-              <div className={`service-catalogue-media${service.slug === 'mtd-income-tax' ? ' service-catalogue-media--illustration' : ''}`}>
-                {service.slug === 'cis' ? (
-                  <div className="service-cis-art" aria-hidden="true">
-                    <svg viewBox="0 0 120 120" focusable="false">
-                      <path d="M22 96h76M38 96V27h11v69M43 27h59M54 27l20 17h27M74 44v15M96 44v15M68 59h34M74 59v37M96 59v37M34 38h15M34 50h15M34 62h15M34 74h15" />
-                      <path d="M98 22v22M91 22h14M101 44l-3 6h6z" />
-                    </svg>
-                  </div>
-                ) : (
+      {serviceRows.map((row, index) => (
+        <section
+          className={`service-catalogue-section ${serviceSectionBackgrounds[index % serviceSectionBackgrounds.length]}`}
+          key={row[0].slug}
+        >
+          <div className="section-wrap service-catalogue">
+            {row.map((service) => (
+              <article className="service-catalogue-card" id={service.slug} key={service.slug}>
+                <div className="service-catalogue-media">
                   <img src={serviceImages[service.slug]} alt="" loading="lazy" />
-                )}
-              </div>
-              <div className="service-catalogue-copy">
-                <h2>{service.title}</h2>
-                <p className="service-summary">{service.summary}</p>
-                <Link className="inline-link" to="/about">
-                  {content.services.serviceAction}<span aria-hidden="true">↗</span>
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
+                </div>
+                <div className="service-catalogue-copy">
+                  <h2>{service.title}</h2>
+                  <p className="service-summary">{service.summary}</p>
+                  {(service.question || service.description) && (
+                    <details className="service-catalogue-details">
+                      <summary>
+                        <span className="service-details-more">{content.services.showMore}</span>
+                        <span className="service-details-less">{content.services.showLess}</span>
+                      </summary>
+                      <div className="service-catalogue-details-content">
+                        {service.question && <h3 className="service-catalogue-question">{service.question}</h3>}
+                        {service.description && <p className="service-catalogue-description">{service.description}</p>}
+                        <button
+                          className="service-details-collapse"
+                          onClick={(event) => {
+                            event.currentTarget.closest('details').open = false
+                          }}
+                          type="button"
+                        >
+                          {content.services.showLess}
+                        </button>
+                      </div>
+                    </details>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
 
       <section className="section-bg--alt">
         <div className="section-wrap service-page-contact">
