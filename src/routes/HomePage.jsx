@@ -13,7 +13,7 @@ export default function HomePage({ content }) {
             <p className="hero-description">{content.hero.description}</p>
             <div className="hero-actions">
               <Link className="button button-primary" to="/#contact">{content.hero.primaryAction}<span aria-hidden="true">↗</span></Link>
-              <Link className="button button-quiet" to="/services">{content.hero.secondaryAction}<span aria-hidden="true">↓</span></Link>
+              <Link className="button button-quiet" to="/services">{content.hero.secondaryAction}<span aria-hidden="true">↗</span></Link>
             </div>
           </div>
           <div className="hero-art" aria-label={content.hero.imageAlt} role="img">
