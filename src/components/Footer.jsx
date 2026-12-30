@@ -24,9 +24,7 @@ export default function Footer({ content }) {
         </div>
         
         <div className="footer-notice">
-          <p>Artwork Notice: Website illustrations are AI-generated and adjusted by our team based on conceptual references.
-            We do not claim exclusive rights. For any queries or concerns, please reach out to info [at] mycertificates.co.uk.
-          </p>
+          <p>{content.footer.disclamer}</p>
           <small>© {new Date().getFullYear()} {content.brand}</small>
         </div>
 

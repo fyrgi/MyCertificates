@@ -23,14 +23,18 @@ export default function AboutPage({ content }) {
               </div>
               <div className="about-contact-detail">
                 <span>{content.contact.otherWays}</span>
-                <p>{content.about.contactHours}</p>
+                <p>{content.contact.specifyOtherWays}</p>
               </div> 
               <div className="about-contact-detail">
                 <span>{content.about.hoursTitle}</span>
                 <p>{content.about.contactHours}</p>
               </div>
             </div>
-            <p>{content.contact.tariff}</p>
+            
+            <div className="hero-note">
+              <span className="note-rule" aria-hidden="true" />
+              <p>{content.contact.tariff}</p>
+            </div>
           </div>
           <div className="page-hero-visual">
             <img className="page-hero-image page-hero-image--cover" src="/images/woman-contact.png" alt={content.about.contactImageAlt} />
@@ -62,7 +66,6 @@ export default function AboutPage({ content }) {
             <p className="eyebrow">{content.faq.eyebrow}</p>
             <h2>{content.faq.title}</h2>
             <p>{content.faq.intro}</p>
-            <Link className="inline-link" to="/#contact">{content.faq.action}<span aria-hidden="true">↗</span></Link>
           </div>
           <div className="faq-list">
             {content.faq.items.map((item) => (

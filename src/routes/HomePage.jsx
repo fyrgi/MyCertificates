@@ -14,10 +14,6 @@ export default function HomePage({ content }) {
               <Link className="button button-primary" to="/#contact">{content.hero.primaryAction}<span aria-hidden="true">↗</span></Link>
               <Link className="button button-quiet" to="/services">{content.hero.secondaryAction}<span aria-hidden="true">↓</span></Link>
             </div>
-            <div className="hero-note">
-              <span className="note-rule" aria-hidden="true" />
-              <p>{content.hero.note}</p>
-            </div>
           </div>
           <div className="hero-art" aria-label={content.hero.imageAlt} role="img">
             <span className="hero-orbit orbit-one" aria-hidden="true" />
