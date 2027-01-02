@@ -9,7 +9,6 @@ export default function UkPropertyPage({ content }) {
         <div className="page-intro page-intro-grid section-wrap">
           <div>
             <PageTitle eyebrow={content.ukProperty.eyebrow} title={content.ukProperty.title} />
-            <p className="page-lead">{content.ukProperty.intro}</p>
           </div>
           <div className="page-hero-visual">
             <img className="page-hero-image page-hero-image--contain" src={publicAssetUrl('/images/woman-property.png')} alt={content.ukProperty.imageAlt} />

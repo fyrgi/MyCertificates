@@ -14,15 +14,7 @@
     "home": "Home",
     "services": "Services",
     "ukProperty": "UK property",
-    "about": "About us",
-    "freeAgentLogin": "freeAgent Login"
-  },
-  "freeAgent": {
-    "link": "https://login.freeagent.com/login",
-    "logoImg": "",
-    "logoAlt": "",
-    "partnerImg": "",
-    "partnerAlt": ""
+    "about": "About us"
   },
   "pageTitles": {
     "home": "Home",
@@ -32,29 +24,22 @@
     "notFound": "Page not found"
   },
   "home": {
-    "servicesTitle": "Explore the services",
-    "aboutAction": "More about MyCertificates",
-    "processTitle": "How it works",
-    "faqTitle": "Questions before you begin"
+    "servicesTitle": "Explore the services"
   },
   "hero": {
     "eyebrow": "Accounting services",
     "title": "Clarity for your business.",
-    "description": "Practical accounting support for sole traders and limited companies. Clear conversations, thoughtful guidance, and the time (space) to focus on what comes next.",
+    "description": "Practical accounting support for sole traders and limited companies. Clear conversations, thoughtful guidance, and the time to focus on what comes next.",
     "primaryAction": "Let's talk",
     "secondaryAction": "Services",
-    "note": "A personal service in Bulgarian and English.",
     "imageAlt": "Illustration of an accountant working at a desk"
   },
 
   "services": {
     "eyebrow": "How I can help",
-    "title": "The numbers, taken care of.",
-    "intro": "Accounting support for sole traders and limited companies.",
     "pageEyebrow": "Services",
     "pageTitle": "Services for your business",
     "pageIntro": "Accounting support, from tax and VAT to payroll and consultations.",
-    "serviceImgAlt": "Visual of growing",
     "openService": "View service",
     "showMore": "Show more",
     "showLess": "Show less",
@@ -116,7 +101,6 @@
     "bottomAction": "Get in touch"
   },
   "ukProperty": {
-    "pageTitle": "UK property accounting support",
     "eyebrow": "UK property",
     "title": "Accounting for rental income for private landlords",
     "imageAlt": "Illustration of accounting documents and a financial checklist",
@@ -145,58 +129,31 @@
     ]
   },
   "about": {
-    "pageTitle": "About MyCertificates",
     "pageEyebrow": "About us",
     "contactHeading": "Get in touch",
     "emailLabel": "Email",
     "emailPlaceholder": "Email address will be added",
-    "whatsappLabel": "WhatsApp",
     "phoneLabel": "Phone*",
     "phonePlaceholder": "Phone number will be added",
     "hoursTitle": "Here when you need us",
     "contactHours": "Get in touch and we'll arrange a time that suits you.",
     "contactImageAlt": "Temporary contact section image",
     "storyHeading": "Working and growing in the UK since 2012.",
-    "eyebrow": "A little about the service",
-    "title": "Good accounting starts with a good conversation.",
     "lead": "With many years of experience, we believe we have a clear understanding of everything that goes into a well-functioning business. From the first spark of an idea, through everyday challenges, to accurately accounting for the results of your hard work.",
     "description": "Clients who trust us can focus on running and growing their businesses, with peace of mind about their accounting.",
     "points": [
       "Personal contact with your accountant",
       "Clear explanations and agreed next steps",
       "Integrity and reliable feedback"
-    ],
-    "action": "Tell me what you need",
-    "icoRegistered": "Information Commissioner's Office (ICO) Registered",
-    "icoText": "We are fully ICO registered and adhere to all obligations under the UK GDPR and Data Protection Act 2018 to ensure personal data is handled securely and lawfully."
-  },
-  "process": {
-    "eyebrow": "Getting started",
-    "title": "A simple first step.",
-    "intro": "Start with a conversation. We'll understand what you need before deciding what support makes sense.",
-    "steps": [
-      {
-        "title": "Share what's on your mind",
-        "description": "Tell me about your business, your questions, and what feels difficult right now."
-      },
-      {
-        "title": "Agree the right support",
-        "description": "We'll discuss the services that fit and clarify what information is needed."
-      },
-      {
-        "title": "Move forward with clarity",
-        "description": "Know the next steps, who is doing what, and how we'll stay in touch."
-      }
     ]
   },
   "faq": {
     "eyebrow": "Good to know",
     "title": "A few common questions.",
     "intro": "Not sure where to start? Here are a few helpful pointers.",
-    "action": "Ask a question",
     "items": [
       {
-        "question": "Which languages can we speak?",
+        "question": "What languages do you speak?",
         "answer": "Our working languages are English and Bulgarian. Our consultants also have a good level of Russian, Swedish, German, and French. You can choose the language that feels most comfortable for you."
       },
       {

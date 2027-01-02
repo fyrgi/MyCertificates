@@ -18,7 +18,7 @@ export default function ServicesPage({ content }) {
         <div className="page-intro page-intro-grid section-wrap">
           <div>
             <PageTitle eyebrow={content.services.pageEyebrow} title={content.services.pageTitle} />
-            <p className="page-lead">{content.services.pageIntro}</p>
+            <p>{content.services.pageIntro}</p>
           </div>
           <div className="page-hero-visual">
               <img className="page-hero-image page-hero-image--contain" src={publicAssetUrl('/images/woman-services.png')} alt={content.services.imageAlt} />
